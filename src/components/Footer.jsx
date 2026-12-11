@@ -29,7 +29,11 @@ function Footer() {
               LinkedIn
             </a>
 
-            <a href="mailto:yazminloker3@gmail.com">
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=yazminloker3@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <Mail size={16} />
               Contacto
             </a>

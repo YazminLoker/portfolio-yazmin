@@ -30,10 +30,11 @@ function Hero() {
 
         <div className="hero-actions">
           <a
-            href="mailto:yazminloker3@gmail.com"
-            className="hero-button"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=yazminloker3@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hero-button hero-button-primary"
           >
-            <Mail size={17} />
             Contáctame
           </a>
 
