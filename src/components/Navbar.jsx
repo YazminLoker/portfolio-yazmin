@@ -80,7 +80,7 @@ function Navbar() {
         </a>
 
         <a
-          href="/cv/CV_YAZMIN_LOKER.pdf"
+          href="/cv/cv_yazmin_loker.pdf"
           className="navbar-link navbar-cv"
           download
         >
